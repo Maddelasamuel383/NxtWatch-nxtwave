@@ -1,0 +1,27 @@
+.gamecon {
+  display: flex;
+  flex-direction: column;
+  background-color: #f9f9f9;
+  color: #000000;
+}
+.gameblack {
+  display: flex;
+  flex-direction: column;
+  background-color: #0f0f0f;
+  color: #ffffff;
+}
+.middlecon {
+  display: flex;
+  flex-direction: row;
+}
+.dis {
+  display: flex;
+  flex-direction: row;
+}
+.gridset {
+  display: grid;
+  grid-template-columns: 100px 100px 100px 100px 100px;
+  grid-template-rows: 100px 100px 100px 100px 100px;
+  grid-row-gap: 150px;
+  grid-column-gap: 150px;
+}

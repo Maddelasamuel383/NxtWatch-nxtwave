@@ -1,0 +1,7 @@
+.display-con {
+  display: flex;
+  flex-direction: column;
+}
+.games {
+  height: 130px;
+}

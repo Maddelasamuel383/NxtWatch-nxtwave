@@ -1,0 +1,21 @@
+.call-con {
+  display: grid;
+  grid-template-rows: auto;
+  grid-template-columns: auto;
+  grid-gap: 20px;
+}
+.middle-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.thumbnail {
+  height: 100px;
+}
+.profile {
+  height: 30px;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+}

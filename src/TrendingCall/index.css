@@ -1,0 +1,40 @@
+.tcon {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  background-color: #000000;
+}
+.t-con {
+  display: flex;
+  flex-direction: column;
+  color: #000000;
+  background-color: #f1f1f1;
+}
+.inner-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  color: #000000;
+  background-color: #ffffff;
+  width: 85vw;
+}
+.inner-dark {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  color: #ffffff;
+  background-color: #000000;
+  width: 85vw;
+}
+.des-con {
+  display: flex;
+  flex-direction: column;
+}
+.view {
+  display: flex;
+  flex-direction: row;
+}
+.images {
+  height: 100px;
+}
+

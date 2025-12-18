@@ -1,0 +1,17 @@
+.home-con {
+  display: flex;
+  flex-direction: column;
+}
+.homecon {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  background-color: black;
+}
+.middle-con {
+  display: flex;
+  flex-direction: row;
+}
+.noVideos {
+  height: 200px;
+}

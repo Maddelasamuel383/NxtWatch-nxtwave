@@ -1,0 +1,75 @@
+.home-con {
+  display: flex;
+  flex-direction: column;
+}
+.homecon {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  background-color: black;
+}
+.body-con {
+  display: flex;
+  flex-direction: row;
+}
+.content-dark {
+  color: #ffffff;
+  background-color: #181818;
+  width: 100vw;
+}
+.content-light {
+  color: #000000;
+  background-color: #f9f9f9;
+  width: 100vw;
+}
+.searchCon {
+  display: flex;
+  flex-direction: row;
+}
+.failure-con {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.novideos-img {
+  height: 400px;
+}
+.des {
+  font-weight: 12px;
+  color: #1e293b;
+}
+.box {
+  display: grid;
+  grid-template-columns: 100px 100px 100px 100px;
+  grid-template-rows: 100px 100px 100px 100px;
+  grid-row-gap: 150px;
+  grid-column-gap: 150px;
+  margin-left: 80px;
+}
+.banner-session {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/nxt-watch-banner-bg.png');
+  background-size: cover;
+  height: 43vh;
+  background-color: #f9f9f9;
+  color: #181818;
+}
+.banner-session-dark {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/nxt-watch-banner-bg.png');
+  background-size: cover;
+  height: 43vh;
+  background-color: #181818;
+  color: #f9f9f9;
+}
+.logoo {
+  height: 40px;
+}
+.banners {
+  display: flex;
+  flex-direction: row;
+}
+.closebtn {
+  background-color: transparent;
+  border-width: 0px;
+  margin-left: 40px;
+  cursor: pointer;
+}

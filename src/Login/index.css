@@ -1,0 +1,72 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  padding-top: 28px;
+  align-items: center;
+}
+.inner-con {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  height: 400px;
+  background-color: #f9f9f9;
+  padding: 14px;
+}
+.image-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.logo-img {
+  height: 40px;
+  width: 140px;
+}
+.form-con {
+  display: flex;
+  flex-direction: column;
+}
+.userLabel {
+  margin-top: 40px;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+.userInput {
+  margin-top: 4px;
+  padding: 6px;
+  align-items: center;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+.passwordLabel {
+  margin-top: 6px;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+.passwordInput {
+  margin-top: 4px;
+  padding: 6px;
+  align-items: center;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+.checkbox-con {
+  display: flex;
+  flex-direction: row;
+}
+.check-box {
+  cursor: pointer;
+}
+.check-label {
+  cursor: pointer;
+}
+.loginBtn {
+  color: #ffffff;
+  background-color: #3b82fc;
+  align-items: center;
+  margin-top: 6px;
+  height: 28px;
+  border-width: 0px;
+  border-radius: 5px;
+  cursor: pointer;
+}

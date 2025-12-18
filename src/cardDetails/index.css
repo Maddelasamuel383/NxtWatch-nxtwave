@@ -1,0 +1,20 @@
+.gamecon {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  color: #000000;
+}
+.gameblack {
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+  color: #ffffff;
+}
+.middlecon {
+  display: flex;
+  flex-direction: row;
+}
+.dis {
+  display: flex;
+  flex-direction: row;
+}
